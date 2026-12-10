@@ -1,8 +1,8 @@
 {
   "modelType": "confirmed-lineup-poisson-v1",
   "featureSchemaVersion": 3,
-  "version": "trained-score-kbo-2026-12-09T17:00:26.425Z",
-  "trainedAt": "2026-12-09T17:00:26.559Z",
+  "version": "trained-score-kbo-2026-12-10T17:00:25.921Z",
+  "trainedAt": "2026-12-10T17:00:26.039Z",
   "intercept": -0.03776441747277493,
   "coefficients": {
     "lineupOps": 0.374285935521455,
